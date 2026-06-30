@@ -1,0 +1,18 @@
+[
+    {
+        "map_id": "MAP001",
+        "requirement": "Customer data must be retained for 7 years.",
+        "task": "Ensure customer data is retained for a minimum of 7 years.",
+        "department": "Data Management, Legal, Compliance",
+        "owner": "Data Governance Lead",
+        "priority": "High"
+    },
+    {
+        "map_id": "MAP002",
+        "requirement": "Annual compliance reporting is required.",
+        "task": "Perform annual compliance reporting.",
+        "department": "Compliance Department",
+        "owner": "Compliance Officer",
+        "priority": "High"
+    }
+]
